@@ -1,0 +1,1 @@
+Copy rnn_model.onnx, lstm_model.onnx, and vocab.json into this folder.
